@@ -1,0 +1,14 @@
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\bin\Debug\net8.0\DungeonMappy.exe
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\bin\Debug\net8.0\DungeonMappy.deps.json
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\bin\Debug\net8.0\DungeonMappy.runtimeconfig.json
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\bin\Debug\net8.0\DungeonMappy.dll
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\bin\Debug\net8.0\DungeonMappy.pdb
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.GeneratedMSBuildEditorConfig.editorconfig
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.AssemblyInfoInputs.cache
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.AssemblyInfo.cs
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.csproj.CoreCompileInputs.cache
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.dll
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\refint\DungeonMappy.dll
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.pdb
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\DungeonMappy.genruntimeconfig.cache
+E:\program\job\projects\RiderProjects\DungeonMappy\DungeonMappy\obj\Debug\net8.0\ref\DungeonMappy.dll
